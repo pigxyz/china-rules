@@ -6,8 +6,8 @@
   },
   "direct": {
     "url": "https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/direct.txt",
-    "sha256": "099df8e195e9c6cc97c5859085aaaabc8f0766ba625308f42df411c22b1acb60",
-    "accepted": 108241
+    "sha256": "15c8debe09cbb01a3a8e963f24f1660a15707be084e6e76bc17206c4ecd2e4cc",
+    "accepted": 108148
   },
   "meta": {
     "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/cn.list",
