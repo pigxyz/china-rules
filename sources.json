@@ -1,13 +1,13 @@
 {
   "cn": {
     "url": "https://raw.githubusercontent.com/felixonmars/dnsmasq-china-list/master/accelerated-domains.china.conf",
-    "sha256": "ee69687166dbfb7a489b736de9a9a8caecd90472e9fcacdf4616014ae05f8822",
-    "accepted": 107708
+    "sha256": "2dff4aa4bd6a9d90de4d95bb2e741f1192917bc0222c119d60b0b9d7b27fdc74",
+    "accepted": 107660
   },
   "direct": {
     "url": "https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/direct.txt",
-    "sha256": "15c8debe09cbb01a3a8e963f24f1660a15707be084e6e76bc17206c4ecd2e4cc",
-    "accepted": 108148
+    "sha256": "ec59d9cebce4a6df6eccc74d3d8ea976245e45d5c6bcc98c43ff0b74f9996102",
+    "accepted": 108102
   },
   "meta": {
     "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/cn.list",
@@ -16,7 +16,7 @@
   },
   "dust": {
     "url": "https://raw.githubusercontent.com/DustinWin/ruleset_geodata/mihomo-ruleset/cn.list",
-    "sha256": "cce09f47547c24ab99efd1aa4add3cb078e07b2260b0df469650be8260995aed",
-    "accepted": 108549
+    "sha256": "88eb3c3002b89cd8e9e0981551d4be61535c2f5e132ebd63a1e529a97b20d7da",
+    "accepted": 108411
   }
 }
