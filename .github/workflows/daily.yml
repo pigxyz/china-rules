@@ -15,10 +15,23 @@ jobs:
     timeout-minutes: 8
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
-      - run: python3 scripts/build.py
+      - name: Read public business rules
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          repository: pigxyz/Surge-Rules
+          ref: main
+          path: business
+          persist-credentials: false
+      - name: Validate sources and domain changes
+        run: |
+          echo "Business revision $(git -C business rev-parse HEAD)" >> "$GITHUB_STEP_SUMMARY"
+          python3 scripts/build.py
+      - name: Report unavailable input or failed validation
+        if: failure()
+        run: echo "Update stopped. Check input and validation logs. No lists published." >> "$GITHUB_STEP_SUMMARY"
       - name: Publish validated files
         run: |
-          git add rule/Surge/China.list rule/Mihomo/China.list sources.json
+          git add rule/Surge/China.list rule/Mihomo/China.list sources.json source-index.txt
           git diff --cached --quiet && exit 0
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
